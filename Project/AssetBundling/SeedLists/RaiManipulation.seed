@@ -12,13 +12,6 @@
         },
         {
             "assetId": {
-                "guid": "{5D846658-301B-548D-870A-B9F812D1586F}"
-            },
-            "platformFlags": 2,
-            "pathHint": "shaders/diffuseglobalillumination/sceneandviewsrgs.azshader"
-        },
-        {
-            "assetId": {
                 "guid": "{643927EB-C53F-504A-AE26-FDEE21A76A27}",
                 "subId": 4285532669
             },
